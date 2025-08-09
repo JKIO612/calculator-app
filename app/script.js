@@ -7,12 +7,12 @@ const displayElement = document.getElementById('display');
 
 function updateDisplay() {
     displayElement.textContent = display;
-    if (display.length > 10) {  
+    /* if (display.length > 10) {  
         displayElement.textContent = 'Error'; // Display error if too long
         display = '0';
         previousValue = null;
         operation = null;
-    }
+    } */
 }
 
 function inputNumber(num) {
@@ -115,7 +115,7 @@ function inputDecimal() {
     updateDisplay();
 }
 
-// Visual feedback functions
+//Visual feedback functions
 function highlightOperation(op) {
     clearOperationHighlight();
     
@@ -152,7 +152,7 @@ document.addEventListener('keydown', function(event) {
             inputOperation('×');
             break;
         case '/':
-            event.preventDefault(); // Prevent browser search
+            event.preventDefault(); //Prevent browser search
             inputOperation('÷');
             break;
         case '=':
